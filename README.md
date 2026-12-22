@@ -107,7 +107,7 @@
 
     <div class="box">
       <strong>التواصل وطلبات حذف البيانات:</strong>
-      لأي استفسار أو طلب حذف بيانات، يُرجى مراسلتنا عبر: <code>abdohalgarhy4@gmail.com</code> (استبدل هذا البريد ببريدك الرسمي قبل النشر).
+      لأي استفسار أو طلب حذف بيانات، يُرجى مراسلتنا عبر: <code>abdohalgarhy4@gmail.com</code>
     </div>
   </main>
 </body>
